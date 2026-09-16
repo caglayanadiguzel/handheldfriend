@@ -1,9 +1,9 @@
-## Interface: 120007
+## Interface: 120100
 ## Title: Handheld Friend
 ## IconTexture: Interface\AddOns\HandheldFriend\icon
 ## Notes: Automatically adjusts Edit Mode layout and action bars for handheld or PC.
 ## Author: Caglayan Adiguzel
-## Version: 1.0.3
+## Version: 1.0.4
 ## RequiredDeps:
 ## X-Curse-Project-ID: 1499810
 ## SavedVariables: HandheldFriendDB
